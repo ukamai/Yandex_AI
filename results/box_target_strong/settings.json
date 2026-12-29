@@ -1,0 +1,26 @@
+{
+  "experiment": "box_target_strong",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "seed": 1,
+  "save_interval": 50,
+  "reward_override": {
+    "box_target": 40.0
+  },
+  "change": "env_cfg.reward_config.scales.box_target = 40.0",
+  "versions": {
+    "python": "3.13.18",
+    "playground": "0.2.0",
+    "jax": "0.12.2",
+    "jaxlib": "0.12.2",
+    "jax-cuda12-plugin": "0.12.2",
+    "jax-cuda12-pjrt": "0.12.2",
+    "torch": "2.14.1+cu130",
+    "rsl-rl-lib": "6.1.0",
+    "mujoco": "4.2.0",
+    "mujoco-mjx": "4.2.0",
+    "brax": "0.14.2",
+    "tensorboard": "2.22.0"
+  },
+  "created_at": "2026-12-26T22:22:38.636817+00:00"
+}
